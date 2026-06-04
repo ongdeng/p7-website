@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Visit | Stillwater House</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Stillwater House home"><span>Stillwater</span><span>House</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Stillwater House</a>
+        <a href="garden.html">Garden</a>
+        <a href="rituals.html">Rituals</a>
+        <a class="active" href="visit.html">Visit</a>
+      </nav>
+    </header>
+
+    <main id="main" class="visit-page">
+      <section class="visit-composition">
+        <div class="visit-panel">
+          <p class="small-title">Visit</p>
+          <h1>Stay with intention</h1>
+          <div class="hairline"></div>
+          <p>We welcome a limited number of guests per day to preserve the quiet. Reservations are by request.</p>
+          <form class="visit-form">
+            <label>Full Name<input name="name" autocomplete="name" /></label>
+            <label>Email Address<input name="email" type="email" autocomplete="email" /></label>
+            <label>Date of Visit<input name="date" type="date" /></label>
+            <label>Number of Guests<select name="guests"><option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+            <label>Message <span>(Optional)</span><textarea name="note" rows="5"></textarea></label>
+            <button class="button dark" type="submit">Request Reservation</button>
+            <p class="form-note" role="status" aria-live="polite">We will respond within 24 hours.</p>
+          </form>
+        </div>
+        <figure class="visit-image">
+          <img src="assets/stillwater-garden.png" alt="Cedar room opening onto the still garden pool" fetchpriority="high" />
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer dark-footer">
+      <span>&copy; Stillwater House</span>
+      <nav aria-label="Footer navigation"><a href="garden.html">Garden</a><a href="rituals.html">Rituals</a><a href="visit.html">Visit</a></nav>
+      <span>Privacy&nbsp;&nbsp;&nbsp;Terms</span>
+    </footer>
+  </body>
+</html>
