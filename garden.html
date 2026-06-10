@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Explore the Stillwater House garden: black pool, pale wisteria, moss path, and rain-polished stone." />
+    <meta name="theme-color" content="#f4f0e8" />
+    <meta property="og:title" content="Garden | Stillwater House" />
+    <meta property="og:description" content="A restrained garden composed through water, bloom, stone, and reflection." />
+    <meta property="og:type" content="website" />
     <title>Garden | Stillwater House</title>
     <link rel="stylesheet" href="styles.css" />
     <script defer src="script.js"></script>
@@ -11,10 +16,10 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Stillwater House home"><span>Stillwater</span><span>House</span></a>
-      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="index.html">Stillwater House</a>
-        <a class="active" href="garden.html">Garden</a>
+        <a class="active" href="garden.html" aria-current="page">Garden</a>
         <a href="rituals.html">Rituals</a>
         <a href="visit.html">Visit</a>
       </nav>
@@ -30,7 +35,7 @@
       </section>
 
       <section class="garden-mosaic">
-        <figure class="mosaic-large"><img src="assets/garden-path.png" alt="Rain-polished stepping stones through moss and water" fetchpriority="high" /></figure>
+        <figure class="mosaic-large"><img src="assets/garden-path.png" alt="Rain-polished stepping stones through moss and water" fetchpriority="high" decoding="async" /></figure>
         <figure><img src="assets/tea-mist.png" alt="A tea bowl steaming beside misty water" loading="lazy" decoding="async" /></figure>
         <figure><img src="assets/stillwater-garden.png" alt="A white heron standing at the black reflecting pool" loading="lazy" decoding="async" /></figure>
       </section>
@@ -56,7 +61,12 @@
 
     <footer class="site-footer">
       <span>Stillwater House</span>
-      <a href="rituals.html">Continue to rituals</a>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">House</a>
+        <a href="rituals.html">Rituals</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <span>Continue softly</span>
     </footer>
   </body>
 </html>

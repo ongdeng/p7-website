@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Follow the quiet rituals of Stillwater House, from dawn tea to evening lantern hours." />
+    <meta name="theme-color" content="#0d1110" />
+    <meta property="og:title" content="Rituals | Stillwater House" />
+    <meta property="og:description" content="A day tuned to weather, tea, garden paths, and lantern light." />
+    <meta property="og:type" content="website" />
     <title>Rituals | Stillwater House</title>
     <link rel="stylesheet" href="styles.css" />
     <script defer src="script.js"></script>
@@ -11,11 +16,11 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Stillwater House home"><span>Stillwater</span><span>House</span></a>
-      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="index.html">Stillwater House</a>
         <a href="garden.html">Garden</a>
-        <a class="active" href="rituals.html">Rituals</a>
+        <a class="active" href="rituals.html" aria-current="page">Rituals</a>
         <a href="visit.html">Visit</a>
       </nav>
     </header>
@@ -31,7 +36,7 @@
       <section class="balance-section standalone">
         <div class="balance-inner">
           <div class="balance-gallery">
-            <img src="assets/tea-mist.png" alt="Tea beside mist and water at dawn" fetchpriority="high" />
+            <img src="assets/tea-mist.png" alt="Tea beside mist and water at dawn" fetchpriority="high" decoding="async" />
             <img src="assets/stillwater-garden.png" alt="The main garden viewed from cedar doors" loading="lazy" decoding="async" />
             <img src="assets/garden-path.png" alt="Rain-polished stepping stones in the garden" loading="lazy" decoding="async" />
             <img src="assets/lantern-hours.png" alt="Warm lanterns reflected in dark water" loading="lazy" decoding="async" />
@@ -48,7 +53,12 @@
 
     <footer class="site-footer dark-footer">
       <span>Stillwater House</span>
-      <a href="visit.html">Reserve the sequence</a>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">House</a>
+        <a href="garden.html">Garden</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <span>Reserve the sequence</span>
     </footer>
   </body>
 </html>

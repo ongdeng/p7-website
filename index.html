@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Stillwater House is a quiet garden retreat shaped by cedar, rain, moss, reflection, and ritual." />
+    <meta name="theme-color" content="#0d1110" />
+    <meta property="og:title" content="Stillwater House" />
+    <meta property="og:description" content="A restrained garden house of glass, water, moss, and quiet ritual." />
+    <meta property="og:type" content="website" />
     <title>Stillwater House</title>
     <link rel="stylesheet" href="styles.css" />
     <script defer src="script.js"></script>
@@ -15,11 +20,11 @@
         <span>House</span>
       </a>
       <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
       </button>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a class="active" href="index.html">Stillwater House</a>
+        <a class="active" href="index.html" aria-current="page">Stillwater House</a>
         <a href="garden.html">Garden</a>
         <a href="rituals.html">Rituals</a>
         <a href="visit.html">Visit</a>
@@ -28,7 +33,7 @@
 
     <main id="main">
       <section class="hero calm-hero">
-        <img class="hero-image" src="assets/stillwater-garden.png" alt="A rain-wet glasshouse garden with a black reflecting pool and white heron" fetchpriority="high" />
+        <img class="hero-image" src="assets/stillwater-garden.png" alt="A rain-wet glasshouse garden with a black reflecting pool and white heron" fetchpriority="high" decoding="async" />
         <div class="hero-shade"></div>
         <div class="hero-copy">
           <h1>Stillness, held in glass and water</h1>

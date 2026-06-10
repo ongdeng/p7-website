@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Request a quiet visit to Stillwater House, a private garden retreat shaped by water, cedar, and ritual." />
+    <meta name="theme-color" content="#f4f0e8" />
+    <meta property="og:title" content="Visit | Stillwater House" />
+    <meta property="og:description" content="Request a slow, intentional visit to the Stillwater House garden." />
+    <meta property="og:type" content="website" />
     <title>Visit | Stillwater House</title>
     <link rel="stylesheet" href="styles.css" />
     <script defer src="script.js"></script>
@@ -11,12 +16,12 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Stillwater House home"><span>Stillwater</span><span>House</span></a>
-      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="index.html">Stillwater House</a>
         <a href="garden.html">Garden</a>
         <a href="rituals.html">Rituals</a>
-        <a class="active" href="visit.html">Visit</a>
+        <a class="active" href="visit.html" aria-current="page">Visit</a>
       </nav>
     </header>
 
@@ -28,9 +33,9 @@
           <div class="hairline"></div>
           <p>We welcome a limited number of guests per day to preserve the quiet. Reservations are by request.</p>
           <form class="visit-form">
-            <label>Full Name<input name="name" autocomplete="name" /></label>
-            <label>Email Address<input name="email" type="email" autocomplete="email" /></label>
-            <label>Date of Visit<input name="date" type="date" /></label>
+            <label>Full Name<input name="name" autocomplete="name" required /></label>
+            <label>Email Address<input name="email" type="email" autocomplete="email" required /></label>
+            <label>Date of Visit<input name="date" type="date" required /></label>
             <label>Number of Guests<select name="guests"><option>2</option><option>1</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
             <label>Message <span>(Optional)</span><textarea name="note" rows="5"></textarea></label>
             <button class="button dark" type="submit">Request Reservation</button>
@@ -38,7 +43,7 @@
           </form>
         </div>
         <figure class="visit-image">
-          <img src="assets/stillwater-garden.png" alt="Cedar room opening onto the still garden pool" fetchpriority="high" />
+          <img src="assets/stillwater-garden.png" alt="Cedar room opening onto the still garden pool" fetchpriority="high" decoding="async" />
         </figure>
       </section>
     </main>
